@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "848709313181",
+    "project_id": "fooddetecter-b4c32",
+    "storage_bucket": "fooddetecter-b4c32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848709313181:android:df07383b92dee352da2a74",
+        "android_client_info": {
+          "package_name": "com.example.fooddetecter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848709313181-81lptl90mnbocjarg2kp7vj7brk1uqv2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fooddetecter",
+            "certificate_hash": "9dba92babf90444dcedf726fda88dc64a16d58fb"
+          }
+        },
+        {
+          "client_id": "848709313181-5rkpqarfnucfmdehcjm74ij93ceo8tl3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlvMxEgVMKWv7n5XNxbABvvNZOqHQBZ9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848709313181-5rkpqarfnucfmdehcjm74ij93ceo8tl3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "848709313181-01oshq243ib8k4v7fiib6o37mlt32k2m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fooddetecter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
